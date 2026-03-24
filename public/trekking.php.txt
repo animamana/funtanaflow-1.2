@@ -1,0 +1,13 @@
+<?php
+$title = "Trekking Montiferru";
+include __DIR__ . "/../inc/header.php";
+?>
+
+<main>
+
+<h1>Trekking</h1>
+<p>Contenuto trekking...</p>
+
+</main>
+
+<?php include __DIR__ . "/../inc/footer.php"; ?>

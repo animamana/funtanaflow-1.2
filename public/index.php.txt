@@ -1,0 +1,46 @@
+<?php
+$title = "Funtana Flow";
+$description = "Escursioni guidate nel Montiferru";
+include __DIR__ . "/../inc/header.php";
+?>
+
+<main>
+
+<!-- INCOLLA QUI il contenuto della tua index.html
+     MA RIMUOVI:
+     - <!DOCTYPE>
+     - <html>
+     - <head>
+     - header
+     - footer
+-->
+
+<!-- ESEMPIO BLOCCO OTTIMIZZATO -->
+
+<section class="hero">
+<img src="/assets/img/hero.webp" alt="Trekking Montiferru">
+</section>
+
+<section class="experiences">
+
+<div class="card">
+<img src="/assets/img/trekking.webp" loading="lazy">
+<h3>Trekking</h3>
+<a href="/trekking.php">Scopri</a>
+</div>
+
+<div class="card">
+<img src="/assets/img/kayak.webp" loading="lazy">
+<h3>Kayak</h3>
+<a href="/esperienze.php">Scopri</a>
+</div>
+
+</section>
+
+<a href="https://wa.me/39XXXXXXXXXX" class="whatsapp">
+Prenota su WhatsApp
+</a>
+
+</main>
+
+<?php include __DIR__ . "/../inc/footer.php"; ?>
